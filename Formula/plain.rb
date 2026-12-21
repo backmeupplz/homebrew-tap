@@ -1,7 +1,7 @@
 class Plain < Formula
   desc "Compile, test and deploy EVM smart contracts"
   homepage "https://getplain.org"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   livecheck do
@@ -11,19 +11,19 @@ class Plain < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/backmeupplz/plain/releases/download/v0.5.0/plain-aarch64-apple-darwin.tar.gz"
-      sha256 "e2d582be8cb015f31e3c678476160a7bd08c32f4b11f687c26b0a4bbf475e2ab"
+      url "https://github.com/backmeupplz/plain/releases/download/v0.6.0/plain-aarch64-apple-darwin.tar.gz"
+      sha256 "e4a057e8f3fbc89773f4da201972969b36e0d721a1ee1fbc549e17566cf9953d"
     end
     on_intel do
-      url "https://github.com/backmeupplz/plain/releases/download/v0.5.0/plain-x86_64-apple-darwin.tar.gz"
-      sha256 "c7d1cbd9b1ca8f35ee0fc8e8a9e0647f3c5890d7848531d1c57d4c48e6281988"
+      url "https://github.com/backmeupplz/plain/releases/download/v0.6.0/plain-x86_64-apple-darwin.tar.gz"
+      sha256 "117a0ad17f6c1b43f08b37faaa261839b06902cfb1deb5975fce874f477bb31c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/backmeupplz/plain/releases/download/v0.5.0/plain-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "677550a42c7b240d9b678ce82fa23e6bbbd70dd67156d8068d9409c61a071bff"
+      url "https://github.com/backmeupplz/plain/releases/download/v0.6.0/plain-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8ee33906fa84bfcf71608b45318a7fe2c236b746a1c2a5e91b618454233e650d"
     end
   end
 
