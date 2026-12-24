@@ -1,7 +1,7 @@
 class Plaintext < Formula
   desc "Post-quantum, end-to-end encrypted password manager: CLI and MCP server"
   homepage "https://getplaintext.org"
-  version "0.1.16"
+  version "0.1.17"
   license "MIT"
 
   livecheck do
@@ -11,23 +11,23 @@ class Plaintext < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.16/plaintext-aarch64-apple-darwin.tar.gz"
-      sha256 "00ee99e0ea8d107a0472b9152022085c2db68fd5432b07e2d66335e384883398"
+      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.17/plaintext-aarch64-apple-darwin.tar.gz"
+      sha256 "50cb85fc3cdca4e1b569e392694827107a72ae67c9c724cd50255e90ace90553"
     end
     on_intel do
-      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.16/plaintext-x86_64-apple-darwin.tar.gz"
-      sha256 "b5738eeaed1ddeba1fb059644b8d523100db3980c0806eabfa46bba9c1fa2155"
+      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.17/plaintext-x86_64-apple-darwin.tar.gz"
+      sha256 "c1cb11fecc7cf962b379dcbf9c57c403756c054e71df1d3285f88035f228ade9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.16/plaintext-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "131da5f45f0e2c5c178315416066c8c2629557e06c3ee775dba129977a7b0696"
+      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.17/plaintext-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cb54192d7559f20e80e43ac395ded44a85765ed216d3a134608af517878388ab"
     end
     on_intel do
-      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.16/plaintext-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b76e726d0c31b216dc80413f0123f52860e375b9bbd2e1375e8f81911ea1433c"
+      url "https://github.com/backmeupplz/plaintext/releases/download/v0.1.17/plaintext-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7074adf7a2c87603b0428f9dbfb7b14c89da490cd5d7ca9f59d2fd5f63c22ac6"
     end
   end
 
