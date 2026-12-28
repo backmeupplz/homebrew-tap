@@ -1,19 +1,19 @@
 class Riftdoor < Formula
   desc "Post-quantum private network for all your devices"
   homepage "https://riftdoor.com"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.0/riftdoor-aarch64-apple-darwin.tar.gz"
-      sha256 "43b73958ad6c6ce2dbff4ac61b1243675169cc5af4382a86c5f829a79c0d4d0c"
+      url "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.1/riftdoor-aarch64-apple-darwin.tar.gz"
+      sha256 "40561a4d873632fc891fa063e9dd6a22caf53f3f878dee6cec54d77c29fa8e3d"
     end
     on_intel do
-      url "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.0/riftdoor-x86_64-apple-darwin.tar.gz"
-      sha256 "b5c59a5f994eb5e2dc5e3e6e90bca0d6c673dbaad2a7711378cf75195f881696"
+      url "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.1/riftdoor-x86_64-apple-darwin.tar.gz"
+      sha256 "b53417006d9b556ef211d744576c864f3f5b07e22c021c97c34d2f77df0be48d"
     end
   end
 
