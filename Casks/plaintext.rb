@@ -1,6 +1,6 @@
 cask "plaintext" do
-  version "0.1.30"
-  sha256 "35886bbcc1e293dedc5f29744d8c715a6a556db36f31f03fc539438e3d23ae7f"
+  version "0.1.31"
+  sha256 "e9da1e9fedc197e12e6f8cf0e187b2d6708c7d64c8de91c03e7cc9d6b0fe44d8"
 
   url "https://github.com/backmeupplz/plaintext/releases/download/v#{version}/plaintext-macos.dmg"
   name "Plaintext"
